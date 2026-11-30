@@ -1,0 +1,17 @@
+{
+  "name": "dawaisaathi-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "vite --host 0.0.0.0", "build": "vite build", "preview": "vite preview"},
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "i18next": "^25.0.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-i18next": "^15.0.0",
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
